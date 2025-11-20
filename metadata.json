@@ -1,0 +1,5 @@
+{
+  "name": "Circuit Lab AI",
+  "description": "An interactive simulation of series and parallel circuits with real-time physics calculations, dynamic SVG animations, and an AI teaching assistant.",
+  "requestFramePermissions": []
+}
